@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Ex04 Simple Calculator - React Project
 ## Date:08-12-2026
 ## Name : DHARANI SREE P
@@ -49,6 +50,7 @@ Upload to GitHub Pages for free hosting.
 
 ## PROGRAM
 
+<<<<<<< HEAD
 App.jsx
 ```
 
@@ -375,15 +377,19 @@ button:active {
   }
 }
 ```
+=======
+>>>>>>> 4a90706711f6100f5a9f2f3821b6ec218990f611
 
 
 ## OUTPUT
 
+<<<<<<< HEAD
 ![Calculator Output](src/image.png)
 
 ![Calculator Output](src/image1.png)
 
 ![Calculator Output](src/image2.png)
+
 
 
 ## RESULT
